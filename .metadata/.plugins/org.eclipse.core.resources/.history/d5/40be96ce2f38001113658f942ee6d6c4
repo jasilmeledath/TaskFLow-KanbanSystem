@@ -1,0 +1,48 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+    <%@ page import="java.util.List" %>
+<%@ page import="com.taskmanagement.model.Task" %>
+<%@ page import="com.taskmanagement.service.TaskService" %>
+
+<%
+    List<Task> tasks = TaskService.getAllTasks();
+%>
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Kanban Board</title>
+</head>
+<body>
+
+<h2>TODO</h2>
+<% for(Task t : tasks) {
+    if(t.getStatus().equals("TODO")) {
+%>
+    <p>
+        <%= t.getTitle() %>
+        <a href="task?action=start&id=<%=t.getId()%>">Start</a>
+    </p>
+<% }} %>
+
+<h2>IN PROGRESS</h2>
+<% for(Task t : tasks) {
+    if(t.getStatus().equals("IN_PROGRESS")) {
+%>
+    <p>
+        <%= t.getTitle() %>
+        <a href="task?action=done&id=<%=t.getId()%>">Done</a>
+    </p>
+<% }} %>
+
+<h2>DONE</h2>
+<% for(Task t : tasks) {
+    if(t.getStatus().equals("DONE")) {
+%>
+    <p><%= t.getTitle() %></p>
+<% }} %>
+
+</body>
+</html>

@@ -1,0 +1,41 @@
+package com.taskmanagement.controller;
+
+import java.io.IOException;
+import javax.servlet.ServletException;
+import javax.servlet.annotation.WebServlet;
+import javax.servlet.http.*;
+
+@WebServlet("/login")
+public class LoginServlet extends HttpServlet {
+	private static final long serialVersionUID = 1L;
+
+	protected void doPost(HttpServletRequest request, HttpServletResponse response)
+			throws ServletException, IOException {
+
+		String username = request.getParameter("username");
+		String password = request.getParameter("password");
+
+		String role = null;
+
+		// Hardcoded users
+		if ("admin".equals(username) && "1234".equals(password)) {
+			role = "ADMIN";
+		} else if ("lead".equals(username) && "1234".equals(password)) {
+			role = "LEAD";
+		} else if ("user".equals(username) && "1234".equals(password)) {
+			role = "MEMBER";
+		} else {
+			// Invalid login → send back to login page
+			response.sendRedirect("login.jsp?error=1");
+			return;
+		}
+
+		// Create session
+		HttpSession session = request.getSession();
+		session.setAttribute("username", username);
+		session.setAttribute("role", role);
+
+		// Redirect to kanban
+		response.sendRedirect("kanban.jsp");
+	}
+}

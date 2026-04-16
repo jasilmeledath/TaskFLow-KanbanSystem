@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<dirs>
+    <entry loc="/Library/Java/JavaVirtualMachines/jdk-18.0.2.1.jdk/Contents/Home" stamp="1702306845127"/>
+    <entry loc="/opt/homebrew/Cellar/openjdk@17/17.0.17/libexec/openjdk.jdk/Contents/Home" stamp="1760341684000"/>
+    <entry loc="/Volumes/Eclipse/Eclipse.app/Contents/Eclipse/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.macosx.aarch64_21.0.10.v20260205-0638" stamp="1772705203000"/>
+    <entry loc="/Library/Java/JavaVirtualMachines/jdk-22.jdk/Contents/Home" stamp="1717514636458"/>
+    <entry loc="/opt/homebrew/opt/openjdk@17/libexec/openjdk.jdk/Contents/Home" stamp="1760341684000"/>
+    <entry loc="/Volumes/Eclipse/Eclipse.app/Contents/Eclipse/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.macosx.aarch64_21.0.10.v20260205-0638/jre" stamp="1772705203000"/>
+</dirs>

@@ -1,0 +1,15 @@
+127.0.0.1 - - [16/Apr/2026:23:00:23 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [16/Apr/2026:23:00:39 +0530] "GET /TaskManagementSystem/login.jsp HTTP/1.1" 200 7579
+0:0:0:0:0:0:0:1 - - [16/Apr/2026:23:00:39 +0530] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 808
+0:0:0:0:0:0:0:1 - - [16/Apr/2026:23:00:48 +0530] "POST /TaskManagementSystem/login HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [16/Apr/2026:23:00:48 +0530] "GET /TaskManagementSystem/manager HTTP/1.1" 200 19894
+0:0:0:0:0:0:0:1 - - [16/Apr/2026:23:00:52 +0530] "POST /TaskManagementSystem/manager HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [16/Apr/2026:23:00:52 +0530] "GET /TaskManagementSystem/manager HTTP/1.1" 200 18111
+0:0:0:0:0:0:0:1 - - [16/Apr/2026:23:00:55 +0530] "POST /TaskManagementSystem/manager HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [16/Apr/2026:23:00:55 +0530] "GET /TaskManagementSystem/manager HTTP/1.1" 200 15961
+0:0:0:0:0:0:0:1 - - [16/Apr/2026:23:03:21 +0530] "POST /TaskManagementSystem/manager HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [16/Apr/2026:23:03:21 +0530] "GET /TaskManagementSystem/manager?success=1 HTTP/1.1" 200 18490
+0:0:0:0:0:0:0:1 - - [16/Apr/2026:23:03:26 +0530] "GET /TaskManagementSystem/logout HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [16/Apr/2026:23:03:26 +0530] "GET /TaskManagementSystem/login.jsp?logout=1 HTTP/1.1" 200 8003
+0:0:0:0:0:0:0:1 - - [16/Apr/2026:23:03:35 +0530] "POST /TaskManagementSystem/login HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [16/Apr/2026:23:03:35 +0530] "GET /TaskManagementSystem/lead HTTP/1.1" 404 781
